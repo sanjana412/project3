@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 hello
 line2
+=======
+line1
+>>>>>>> 7c3fb98adcf707057a62b8b60b38c4d5e55d58ac
